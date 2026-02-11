@@ -1,0 +1,14 @@
+{
+    "from": "User",
+    "inherits": "Prusa MK4S 0.4 nozzle",
+    "is_custom_defined": "0",
+    "max_layer_height": [
+        "0.32"
+    ],
+    "name": "Prusa MK4S 0.4 nozzle - custom",
+    "print_host": "192.168.0.18",
+    "print_host_webui": "maker",
+    "printer_settings_id": "Prusa MK4S 0.4 nozzle - custom",
+    "printhost_apikey": "e7DM8fFStYUdKQp",
+    "version": "2.3.1.10"
+}

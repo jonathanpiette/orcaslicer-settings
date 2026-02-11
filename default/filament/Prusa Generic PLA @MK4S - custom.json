@@ -1,0 +1,49 @@
+{
+    "default_filament_colour": [
+        "#191919"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_max_volumetric_speed": [
+        "200"
+    ],
+    "filament_retract_when_changing_layer": [
+        "0"
+    ],
+    "filament_retraction_length": [
+        "0.3"
+    ],
+    "filament_settings_id": [
+        "Prusa Generic PLA @MK4S - custom"
+    ],
+    "filament_wipe": [
+        "0"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "65"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "65"
+    ],
+    "inherits": "Prusa Generic PLA @MK4S",
+    "is_custom_defined": "0",
+    "name": "Prusa Generic PLA @MK4S - custom",
+    "nozzle_temperature": [
+        "195"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "195"
+    ],
+    "nozzle_temperature_range_high": [
+        "200"
+    ],
+    "pressure_advance": [
+        "0.03"
+    ],
+    "slow_down_layer_time": [
+        "0"
+    ],
+    "version": "2.3.1.10"
+}

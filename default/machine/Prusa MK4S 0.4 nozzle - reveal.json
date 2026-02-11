@@ -1,0 +1,18 @@
+{
+    "from": "User",
+    "inherits": "Prusa MK4S 0.4 nozzle",
+    "is_custom_defined": "0",
+    "layer_change_gcode": ";AFTER_LAYER_CHANGE\n  ;[layer_z]\n  {if ! spiral_mode}M74 W[extruded_weight_total]{endif}\n\n  ; Configuration des pins GPIO (à faire une seule fois\n  au début)\n  M262 P0 B0          ; Pin 0 = sortie (shutter)\n  M262 P1 B0          ; Pin 1 = sortie (focus)\n\n  ; Timelapse - Plateau et tête au centre\n  G1 E-0.5 F2700      ; Petite rétraction\n  G1 X125 Y105 F9000  ; Tête et plateau AU CENTRE\n  (250x210mm)\n  G4 S0               ; Attend fin du mouvement\n\n  ; Déclenche focus puis photo sur Canon EOS 550D\n  M264 P1 B1          ; Active FOCUS (pin 1)\n  G4 P800             ; Attend 800ms pour l'autofocus\n  M264 P0 B1          ; Active SHUTTER (pin 0)\n  G4 P300             ; Attend 300ms\n  M264 P0 B0          ; Désactive SHUTTER\n  M264 P1 B0          ; Désactive FOCUS\n\n  G4 P200             ; Attend que la photo soit prise\n  G1 E0.5 F2700       ; Recharge le filament",
+    "manual_filament_change": "1",
+    "max_layer_height": [
+        "0.32"
+    ],
+    "name": "Prusa MK4S 0.4 nozzle - reveal",
+    "print_host": "192.168.0.18",
+    "print_host_webui": "maker",
+    "printer_settings_id": "Prusa MK4S 0.4 nozzle - reveal",
+    "printhost_apikey": "e7DM8fFStYUdKQp",
+    "purge_in_prime_tower": "0",
+    "single_extruder_multi_material": "1",
+    "version": "2.3.1.10"
+}
